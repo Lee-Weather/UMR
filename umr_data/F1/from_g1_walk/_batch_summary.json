@@ -1,0 +1,263 @@
+[
+  {
+    "short": "15_14",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\CMU\\15_14_stageii.npz",
+    "source_seconds": 74.88333333333334,
+    "archive": "CMU",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\15_14_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 635.3
+  },
+  {
+    "short": "35_27",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\CMU\\35_27_stageii.npz",
+    "source_seconds": 81.725,
+    "archive": "CMU",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\35_27_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 717.1
+  },
+  {
+    "short": "120_20",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\CMU\\120_20_stageii.npz",
+    "source_seconds": 89.45833333333333,
+    "archive": "CMU",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\120_20_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 750.2
+  },
+  {
+    "short": "15_03",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\CMU\\15_03_stageii.npz",
+    "source_seconds": 104.58333333333333,
+    "archive": "CMU",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\15_03_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 873.2
+  },
+  {
+    "short": "38_04",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\CMU\\38_04_stageii.npz",
+    "source_seconds": 71.925,
+    "archive": "CMU",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\38_04_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 602.4
+  },
+  {
+    "short": "56_05",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\CMU\\56_05_stageii.npz",
+    "source_seconds": 61.325,
+    "archive": "CMU",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\56_05_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 493.5
+  },
+  {
+    "short": "41_09",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\CMU\\41_09_stageii.npz",
+    "source_seconds": 64.31666666666666,
+    "archive": "CMU",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\41_09_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 552.3
+  },
+  {
+    "short": "56_07",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\CMU\\56_07_stageii.npz",
+    "source_seconds": 78.5,
+    "archive": "CMU",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\56_07_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 617.9
+  },
+  {
+    "short": "86_10",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\CMU\\86_10_stageii.npz",
+    "source_seconds": 63.19166666666667,
+    "archive": "CMU",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\86_10_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 555.1
+  },
+  {
+    "short": "HDM_bk_01-01_02_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_bk_01-01_02_120_stageii.npz",
+    "source_seconds": 72.89166666666667,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_bk_01-01_02_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 625.4
+  },
+  {
+    "short": "HDM_bk_01-01_01_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_bk_01-01_01_120_stageii.npz",
+    "source_seconds": 85.69166666666666,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_bk_01-01_01_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 726.5
+  },
+  {
+    "short": "HDM_bk_01-01_03_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_bk_01-01_03_120_stageii.npz",
+    "source_seconds": 74.74166666666666,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_bk_01-01_03_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 642.6
+  },
+  {
+    "short": "HDM_bk_02-02_01_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_bk_02-02_01_120_stageii.npz",
+    "source_seconds": 55.666666666666664,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_bk_02-02_01_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 492.7
+  },
+  {
+    "short": "HDM_bk_02-02_02_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_bk_02-02_02_120_stageii.npz",
+    "source_seconds": 59.125,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_bk_02-02_02_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 527.1
+  },
+  {
+    "short": "HDM_dg_01-01_01_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_dg_01-01_01_120_stageii.npz",
+    "source_seconds": 62.85,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_dg_01-01_01_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 553.0
+  },
+  {
+    "short": "HDM_dg_01-01_02_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_dg_01-01_02_120_stageii.npz",
+    "source_seconds": 63.833333333333336,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_dg_01-01_02_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 547.3
+  },
+  {
+    "short": "HDM_dg_01-03_02_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_dg_01-03_02_120_stageii.npz",
+    "source_seconds": 31.616666666666667,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_dg_01-03_02_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 293.4
+  },
+  {
+    "short": "HDM_dg_01-03_03_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_dg_01-03_03_120_stageii.npz",
+    "source_seconds": 29.866666666666667,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_dg_01-03_03_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 278.7
+  },
+  {
+    "short": "HDM_dg_01-01_03_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_dg_01-01_03_120_stageii.npz",
+    "source_seconds": 64.05833333333334,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_dg_01-01_03_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 560.2
+  },
+  {
+    "short": "HDM_mm_01-03_01_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_mm_01-03_01_120_stageii.npz",
+    "source_seconds": 32.733333333333334,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_mm_01-03_01_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 304.4
+  },
+  {
+    "short": "HDM_mm_01-03_02_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_mm_01-03_02_120_stageii.npz",
+    "source_seconds": 33.5,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_mm_01-03_02_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 310.6
+  },
+  {
+    "short": "HDM_mm_01-01_01_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_mm_01-01_01_120_stageii.npz",
+    "source_seconds": 69.675,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_mm_01-01_01_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 606.0
+  },
+  {
+    "short": "HDM_mm_01-01_02_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_mm_01-01_02_120_stageii.npz",
+    "source_seconds": 68.80833333333334,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_mm_01-01_02_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 599.6
+  },
+  {
+    "short": "HDM_mm_02-02_03_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_mm_02-02_03_120_stageii.npz",
+    "source_seconds": 35.30833333333333,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_mm_02-02_03_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 329.0
+  },
+  {
+    "short": "HDM_mm_02-02_02_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_mm_02-02_02_120_stageii.npz",
+    "source_seconds": 70.83333333333333,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_mm_02-02_02_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 616.6
+  },
+  {
+    "short": "HDM_tr_01-01_01_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_tr_01-01_01_120_stageii.npz",
+    "source_seconds": 74.10833333333333,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_tr_01-01_01_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 634.4
+  },
+  {
+    "short": "HDM_tr_05-03_04_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_tr_05-03_04_120_stageii.npz",
+    "source_seconds": 53.775,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_tr_05-03_04_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 457.6
+  },
+  {
+    "short": "HDM_tr_03-01_01_120",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\HDM05\\HDM_tr_03-01_01_120_stageii.npz",
+    "source_seconds": 78.825,
+    "archive": "HDM05",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\HDM_tr_03-01_01_120_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 668.6
+  },
+  {
+    "short": "120_19",
+    "source": "E:\\G1\\G1_supermimic\\datasets\\source\\p0_src\\CMU\\120_19_stageii.npz",
+    "source_seconds": 106.6,
+    "archive": "CMU",
+    "out": "E:\\umr\\umr_data\\F1\\from_g1_walk\\120_19_weichai_f1_29.npz",
+    "retarget": "ok",
+    "retarget_sec": 783.3
+  }
+]
